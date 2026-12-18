@@ -1,0 +1,15 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+# Proved memory safe, the build fails if a proof doesn't check.
+rattle_binary(
+    name = "php_parser_in_rattle",
+    deps = ["@rattle//library/std"],
+)
+
+# The same program without proofs, for quick runs.
+rattle_binary(
+    name = "unproved",
+    o3 = True,
+    proved = False,
+    deps = ["@rattle//library/std"],
+)

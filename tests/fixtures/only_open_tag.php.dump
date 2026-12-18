@@ -1,0 +1,23 @@
+&ast.Root{
+	Position: &position.Position{
+		StartLine: -1,
+		EndLine:   -1,
+		StartPos:  -1,
+		EndPos:    -1,
+	},
+	Stmts: []ast.Vertex{},
+	EndTkn: &token.Token{
+		FreeFloating: []*token.Token{
+			{
+				ID: token.T_OPEN_TAG,
+				Value: []byte("<?php"),
+				Position: &position.Position{
+					StartLine: 1,
+					EndLine:   1,
+					StartPos:  0,
+					EndPos:    5,
+				},
+			},
+		},
+	},
+},

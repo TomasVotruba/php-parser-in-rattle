@@ -1,0 +1,6 @@
+# Only for quick checks with rustc. The real build is Bazel with Rattle, see README.md.
+[package]
+name = "php_parser_in_rattle"
+version = "0.1.0"
+edition = "2024"
+publish = false

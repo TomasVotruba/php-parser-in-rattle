@@ -1,0 +1,9 @@
+"""A PHP parser written in Rattle."""
+
+module(name = "php_parser_in_rattle")
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    path = "../rattle/rattle",
+)
